@@ -1,0 +1,16 @@
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\obj\Debug\net8.0-windows\SupportTickets.DesktopClient.Form1.resources
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\obj\Debug\net8.0-windows\SupportTickets.DesktopClient.csproj.GenerateResource.cache
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\obj\Debug\net8.0-windows\SupportTickets.DesktopClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\obj\Debug\net8.0-windows\SupportTickets.DesktopClient.AssemblyInfoInputs.cache
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\obj\Debug\net8.0-windows\SupportTickets.DesktopClient.AssemblyInfo.cs
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\obj\Debug\net8.0-windows\SupportTickets.DesktopClient.csproj.CoreCompileInputs.cache
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\bin\Debug\net8.0-windows\SupportTickets.DesktopClient.exe
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\bin\Debug\net8.0-windows\SupportTickets.DesktopClient.deps.json
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\bin\Debug\net8.0-windows\SupportTickets.DesktopClient.runtimeconfig.json
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\bin\Debug\net8.0-windows\SupportTickets.DesktopClient.dll
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\bin\Debug\net8.0-windows\SupportTickets.DesktopClient.pdb
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\obj\Debug\net8.0-windows\SupportTickets.DesktopClient.dll
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\obj\Debug\net8.0-windows\refint\SupportTickets.DesktopClient.dll
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\obj\Debug\net8.0-windows\SupportTickets.DesktopClient.pdb
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\obj\Debug\net8.0-windows\SupportTickets.DesktopClient.genruntimeconfig.cache
+C:\Users\10828761\source\repos\SupportTickets.Api\SupportTickets.DesktopClient\obj\Debug\net8.0-windows\ref\SupportTickets.DesktopClient.dll
